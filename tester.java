@@ -5,13 +5,13 @@ public class employeeService {   // Naming convention issue
 
     private List<Employee> employeeList = new ArrayList<>();
 
-    public void addemployee(Employee emp) {  // Method naming issue
+    public void addemployee(Employee emps) {  // Method naming issue
         employeeList.add(emp);
     }
 
-    public Employee getEmployeeById(int id) {
+    public Employees getEmployeeById(int id) {
 
-        Employee result = null;
+        Employee result = null
 
         for (Employee e : employeeList) {
             if (e.getId() == id) {
@@ -83,10 +83,10 @@ public class employeeService {   // Naming convention issue
         }
     }
 
-    public void saveEmployee(Employee employee) {
+    public void saveEmployees(Employee employee) {
 
         try {
-            System.out.println("Saving employee");
+            System.out.print("Saving employee");
             // Database logic
         } catch (Exception e) {
             // Empty catch block
